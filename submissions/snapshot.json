@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T10:15:33Z",
+  "generated_at": "2026-12-16T10:15:58Z",
   "installation_id": "a6287462-314f-4978-a768-6d695e08f8fb",
   "integrity_flags": [],
-  "log_head_hash": "a85dc371d005a78772bddf7be601abd1789a908e1c1dedf5d950ffe9e50660b0",
-  "log_head_seq": 72,
-  "previous_commit": "c35ba8c9f193a66ac0c5579f35aec9a3145168ca",
-  "previous_snapshot_hash": "04e7d155c8ac6e494fac8c7d9427710451be7b904e06ec9165a156d8ef37d8e1",
+  "log_head_hash": "25ffcc90cf07d8c6aac196ab4655aec0125ab666a6bfdf923fda3fa422b7d07c",
+  "log_head_seq": 73,
+  "previous_commit": "4b2c5f54e4ae826e11d0fcb6f53ff152c56e0887",
+  "previous_snapshot_hash": "d4f3fc048f6053deffd38951558a57060397ef7896cd9320c32da56946dc4963",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "8bc5f942-5252-4ec2-add2-1430b76773f4",
+  "snapshot_id": "1b511ef9-a173-476b-8414-12fae6af261d",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -449,12 +449,15 @@
           },
           {
             "activity_id": "m4-search-insert",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 7,
+        "activities_passed": 8,
         "activities_total": 11,
         "best_assessment": null,
         "module_id": "m4-binary-search"
@@ -674,7 +677,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 291
+    "xp_total": 300
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -692,6 +695,7 @@
     "work/m3-stack-queue/m3-valid-parentheses.py",
     "work/m4-binary-search/m4-binary-search.py",
     "work/m4-binary-search/m4-first-bad.py",
-    "work/m4-binary-search/m4-fix-binary-search.py"
+    "work/m4-binary-search/m4-fix-binary-search.py",
+    "work/m4-binary-search/m4-search-insert.py"
   ]
 }
